@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Details | MovieVerse</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="css/details.css">
+</head>
+
+<body>
+
+    <nav>
+
+        <div class="logo">
+            MovieVerse
+        </div>
+
+        <a href="index.html" class="back-btn">
+            ← Back
+        </a>
+
+
+
+    </nav>
+
+    <main class="details-container">
+
+        <div class="poster-section">
+
+            <img id="moviePoster" src="" alt="Movie Poster">
+
+        </div>
+
+        <div class="info-section">
+
+            <h1 id="movieTitle">Movie Title</h1>
+
+            <p id="moviePlot"></p>
+
+            <div class="details-grid">
+
+                <p><strong>Released:</strong> <span id="released"></span></p>
+
+                <p><strong>Runtime:</strong> <span id="runtime"></span></p>
+
+                <p><strong>Genre:</strong> <span id="genre"></span></p>
+
+                <p><strong>Language:</strong> <span id="language"></span></p>
+
+                <p><strong>Country:</strong> <span id="country"></span></p>
+
+                <p><strong>Director:</strong> <span id="director"></span></p>
+
+                <p><strong>Casts:</strong> <span id="actors"></span></p>
+
+                <p><strong>Awards:</strong> <span id="awards"></span></p>
+
+                <p><strong>IMDb Rating:</strong> ⭐ <span id="rating"></span></p>
+
+            </div>
+
+            <div class="buttons">
+
+                <button id="watchlistBtn">
+                    ❤️ Add to Watchlist
+                </button>
+
+                <button id="watchedBtn">
+                    ✔ Mark as Watched
+                </button>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <a href="#top" class="top-btn">↑</a>
+
+
+    <script src="js/api.js"></script>
+
+    <script src="js/storage.js"></script>
+
+    <script src="js/toast.js"></script>
+
+    <script src="js/details.js"></script>
+
+
+</body>
+
+</html>
